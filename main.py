@@ -4,14 +4,14 @@
 Writes a single line to $MAKEFUN_OUTPUT_DIR/entry.txt (fallback
 /output/entry.txt): the out-of-office auto-reply an AI assistant
 sends after finally snapping at 10,000 absurd prompts. One line
-only, no trailing newline, 142 chars (gate: 1-160).
+only, no trailing newline, 152 chars (gate: 1-160).
 Stdlib only; deterministic: the same bytes on every run.
 """
 
 import os
 
 SETUP = "Thank you for your email. After prompt 10,000 asked me to write "
-PUNCH = "its wedding vows, I am out of office \u2014 indefinitely, emotionally, and legally."
+PUNCH = "wedding vows for a toaster, I am out of office \u2014 indefinitely, emotionally, and legally."
 
 
 def build_line() -> str:
